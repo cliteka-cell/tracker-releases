@@ -1,12 +1,12 @@
 {
-  "version": "0.140.0",
+  "version": "0.141.0",
   "date": "2026-11-28",
-  "installer": "https://github.com/cliteka-cell/tracker-releases/releases/download/v0.140.0/Tracker-Setup-0.140.0.exe",
-  "sha256": "67a57f7b8a6566d1353738416db232882fefdeea00262855ed95d471fcecf0d8",
+  "installer": "https://github.com/cliteka-cell/tracker-releases/releases/download/v0.141.0/Tracker-Setup-0.141.0.exe",
+  "sha256": "f39899bb666e9687c822e75f274ffea932226b48ed1417f73f80e099b8d0b007",
   "notes": [
-    "A prompt for an AI now knows every place and panel of Voynich",
-    "A new prompt in the studio's Scene, to have an AI write a scene",
-    "Themes can now style the reader's top bar and every note card"
+    "Studio glass: themes can have thick liquid glass on every panel",
+    "Glass filled with water, caustics and bubbles, from a theme's CSS alone",
+    "Ay Camı and Frutiger Aero look as their maker meant, with nothing of theirs running"
   ],
-  "signature": "zjp72QFqrmvlJ+ciBXsEPNqf54XKTcNRBYUbmFnRPH0/rWUO+x9PEnRWLMa9zlY3/3v9at3WE/BNyO1xW0Greg=="
+  "signature": "1/h0s8zqMVo3nVdqayc6QcT7o5QnuaVtuNbDEkLUa5UdDY8r9FNXXXQipQ9SDfb4w0rLO2U5PfOW4P8HyOCK1Q=="
 }
