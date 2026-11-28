@@ -1,12 +1,12 @@
 {
-  "version": "0.141.0",
+  "version": "0.142.0",
   "date": "2026-11-28",
-  "installer": "https://github.com/cliteka-cell/tracker-releases/releases/download/v0.141.0/Tracker-Setup-0.141.0.exe",
-  "sha256": "f39899bb666e9687c822e75f274ffea932226b48ed1417f73f80e099b8d0b007",
+  "installer": "https://github.com/cliteka-cell/tracker-releases/releases/download/v0.142.0/Tracker-Setup-0.142.0.exe",
+  "sha256": "c81c6183067d218daa2a57db3236884e3323ac2a42f9e6f9f2a3dde61b328757",
   "notes": [
-    "Studio glass: themes can have thick liquid glass on every panel",
-    "Glass filled with water, caustics and bubbles, from a theme's CSS alone",
-    "Ay Camı and Frutiger Aero look as their maker meant, with nothing of theirs running"
+    "The glass cursor: a theme can turn the mouse pointer into a small piece of its glass",
+    "Live water: the sea in a theme's picture can move, ripple under the mouse and ring where you click",
+    "A prompt for an AI now knows studio glass, the glass cursor and live water"
   ],
-  "signature": "1/h0s8zqMVo3nVdqayc6QcT7o5QnuaVtuNbDEkLUa5UdDY8r9FNXXXQipQ9SDfb4w0rLO2U5PfOW4P8HyOCK1Q=="
+  "signature": "1c1KyIAUrPK+yO7DGqgLtjU4WdvwE2fD0lfKInw1o7T6eEN1j366/0SrraxltCvUJRAGngY3DY9R+Fboq5T3yA=="
 }
