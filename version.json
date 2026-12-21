@@ -1,12 +1,10 @@
 {
-  "version": "0.143.0",
-  "date": "2026-12-20",
-  "installer": "https://github.com/cliteka-cell/tracker-releases/releases/download/v0.143.0/Tracker-Setup-0.143.0.exe",
-  "sha256": "bf08711ce510e99e465793b2752a42a4bbd1d183ed0dcbc90df80fc42981126a",
+  "version": "0.144.0",
+  "date": "2026-12-21",
+  "installer": "https://github.com/cliteka-cell/tracker-releases/releases/download/v0.144.0/Tracker-Setup-0.144.0.exe",
+  "sha256": "5053f34ecd0d7be05c8de307aa38fe5235cadbd893e446e5522b42c11eb1affc",
   "notes": [
-    "On a phone, tapping another circle opens it, not its notifications",
-    "See the call's cameras while you watch a shared screen, in full screen too",
-    "A shared screen is sharp again sooner after a hiccup on the line"
+    "On a phone, Notes, Circles and Home open without the page standing still"
   ],
-  "signature": "6qm5WvPQkQvHqq0M79j0wvPRcC6AlkuGeFZbHtZ5ypEUys26zA3/V24J6th1U5SDSQXLhcB8F0Ropid0K274Yw=="
+  "signature": "Bx1wN0FOlI95DUsKzqrho4nki/ZqvEbRrVAelriRilgEBRM4ungMnmc1DYlXmdVtnfoM9caiJVNkY0tBTP+1NA=="
 }
